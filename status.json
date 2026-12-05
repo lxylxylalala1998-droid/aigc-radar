@@ -1,0 +1,108 @@
+{
+ "runAt": 1796474026056,
+ "sources": {
+  "weibo": {
+   "name": "微博热搜",
+   "ok": true,
+   "count": 50,
+   "ms": 967,
+   "lastOk": 1796474026056
+  },
+  "douyinHot": {
+   "name": "抖音热榜+话题视频",
+   "ok": true,
+   "count": 92,
+   "ms": 62509,
+   "warnings": [],
+   "lastOk": 1796474026056
+  },
+  "biliHot": {
+   "name": "B站热搜",
+   "ok": true,
+   "count": 50,
+   "ms": 927,
+   "lastOk": 1796474026056
+  },
+  "biliAI": {
+   "name": "B站 AI 稿件",
+   "ok": true,
+   "count": 867,
+   "ms": 122747,
+   "warnings": [],
+   "lastOk": 1796474026056
+  },
+  "tikhub": {
+   "name": "抖音高赞 AIGC（每天一次）",
+   "ok": true,
+   "count": 382,
+   "ms": 112450,
+   "warnings": [
+    "详情 7715007863185296683：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 7714657861859775161：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request."
+   ],
+   "info": "热榜 622 条，查详情 150 条（新视频 100、刷新老视频累计赞 50），带 AI 标 382 条；本次约花 0.169 美元，余额约 8.150",
+   "lastOk": 1796430045248
+  },
+  "xhs": {
+   "name": "小红书 AIGC + 热点（每天一次）",
+   "ok": true,
+   "count": 34,
+   "ms": 13264,
+   "warnings": [
+    "热点第1页：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request."
+   ],
+   "info": "内容广场 102 条，查详情 15 条，带 AI 标 34 条；热点 0 条；本次约花 0.21 美元，余额约 8.13",
+   "lastOk": 1796430045248
+  },
+  "qqmusic": {
+   "name": "QQ音乐榜",
+   "ok": true,
+   "count": 100,
+   "ms": 1338,
+   "lastOk": 1796474026056
+  },
+  "netease": {
+   "name": "网易云音乐榜",
+   "ok": true,
+   "count": 100,
+   "ms": 2070,
+   "lastOk": 1796474026056
+  },
+  "douyinMusic": {
+   "name": "抖音热歌榜",
+   "ok": true,
+   "count": 100,
+   "ms": 2091,
+   "lastOk": 1796474026056
+  },
+  "biliMusic": {
+   "name": "B站音乐榜",
+   "ok": true,
+   "count": 30,
+   "ms": 1800,
+   "lastOk": 1796474026056
+  },
+  "rss": {
+   "name": "AI 资讯 RSS",
+   "ok": true,
+   "count": 72,
+   "ms": 2295,
+   "warnings": [],
+   "lastOk": 1796474026056
+  },
+  "hn": {
+   "name": "Hacker News",
+   "ok": true,
+   "count": 18,
+   "ms": 1834,
+   "lastOk": 1796474026056
+  },
+  "hf": {
+   "name": "Hugging Face 热门模型",
+   "ok": true,
+   "count": 25,
+   "ms": 1649,
+   "lastOk": 1796474026056
+  }
+ }
+}
