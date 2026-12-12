@@ -1,0 +1,493 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": 1796001044939,
+ "range": [
+  "2026-11-23",
+  "2026-11-29"
+ ],
+ "errors": [],
+ "summary": "AI短剧合集化与8秒魔性整活双线爆发，24小时飙升选题后劲最足，工具热度向即梦、剪映集中。",
+ "themes": [
+  {
+   "title": "AI短剧合集连载",
+   "platform": "双平台",
+   "why": "20分钟到153分钟大合集一次看爽，收藏分享高，续集能反复吃流量"
+  },
+  {
+   "title": "8秒魔性整活循环",
+   "platform": "抖音",
+   "why": "灭霸、浣熊等IP配洗脑BGM，完播和分享极高，小号也能爆"
+  },
+  {
+   "title": "第一人称经典重构",
+   "platform": "B站",
+   "why": "西游记、名著恐怖化视角新鲜，弹幕互动强，系列可开坑"
+  },
+  {
+   "title": "AI怀旧情怀杀",
+   "platform": "双平台",
+   "why": "爱情公寓、老剧续写戳青春遗憾，情绪共鸣带来高分享"
+  },
+  {
+   "title": "AI情绪金句短片",
+   "platform": "B站",
+   "why": "人生选择、亲情遗憾类3分钟短片，收藏率高易被推荐"
+  }
+ ],
+ "directions": [
+  {
+   "title": "8秒IP魔性循环整活",
+   "platform": "抖音",
+   "why": "童话镇8秒涨51.9万赞、灭霸系列反复上榜，24小时飙升信号最强",
+   "how": "选一个大众熟知的IP角色，写一句反差台词，文生图定形象→图生视频做夸张动作→卡洗脑BGM卡点，控制在15秒内"
+  },
+  {
+   "title": "AI短剧合集连更",
+   "platform": "双平台",
+   "why": "丧尸村、发小系列合集播放破千万，收藏分享双高，长尾足",
+   "how": "先定世界观和主角，批量出分集脚本→统一角色形象生成→单集2分钟，攒4集拼合集，标题带集数和「全片AI制作」"
+  },
+  {
+   "title": "第一人称名著恐怖化",
+   "platform": "B站",
+   "why": "第一人称西游记471万播放，弹幕护体玩法适配B站社区",
+   "how": "选经典桥段，用第一人称视角写旁白脚本→文生图出阴森场景→图生视频加运镜，配压迫感音效，结尾留系列钩子"
+  },
+  {
+   "title": "老剧续写情怀短片",
+   "platform": "抖音",
+   "why": "爱情公寓续写多次上榜，情怀+圆满结局分享率高",
+   "how": "挑一部有集体记忆的老剧，写一个观众遗憾的结局补完→固定角色形象生成→关键台词配配音，2到3分钟，标题点明续写哪段"
+  },
+  {
+   "title": "AI情绪金句3分钟片",
+   "platform": "B站",
+   "why": "「别人过得好你就要扣分吗」586万播放，收藏7.5万，情绪片长尾好",
+   "how": "从一句扎心金句倒推故事，先写3段式脚本→文生图定色调→图生视频做慢镜头，配旁白和钢琴BGM，结尾定格金句字幕"
+  }
+ ],
+ "top": {
+  "douyin": [
+   {
+    "title": "这项目，本王投了！",
+    "url": "https://www.douyin.com/video/7711650599343142585",
+    "src": "douyin",
+    "heat": 6046826,
+    "author": "王七叶",
+    "type": "AI整活",
+    "fans": 14518582,
+    "pubAt": 1795515600000
+   },
+   {
+    "title": "观看的所有视频，均来源于网络AI视频。 无不良引导，仅供娱乐。",
+    "url": "https://www.douyin.com/video/7712440670597680427",
+    "src": "douyin",
+    "heat": 820863,
+    "author": "阿哲什么都会",
+    "type": "AI整活",
+    "fans": 6437575,
+    "pubAt": 1795692551000
+   },
+   {
+    "title": "天气一冷就乱穿衣服不是人之常情吗！ 全片由即梦AI制作",
+    "url": "https://www.douyin.com/video/7711340103780117626",
+    "src": "douyin",
+    "heat": 684979,
+    "author": "别闹了豆刨",
+    "type": "AI整活",
+    "fans": 3958666,
+    "pubAt": 1795436280000
+   },
+   {
+    "title": "爱人的离世是一生的潮湿 根据真实事件改编（全片由即梦AI制作）",
+    "url": "https://www.douyin.com/video/7711672712950811904",
+    "src": "douyin",
+    "heat": 589109,
+    "author": "黑猫加载ing",
+    "type": "AI影视",
+    "fans": 453071,
+    "pubAt": 1795513737000
+   },
+   {
+    "title": "那些年的一些事",
+    "url": "https://www.douyin.com/video/7713043028772483321",
+    "src": "douyin",
+    "heat": 546667,
+    "author": "小昊导演",
+    "type": "AI影视",
+    "fans": 15371,
+    "pubAt": 1795846821000,
+    "low": true
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "假如我能永生",
+    "url": "https://www.bilibili.com/video/BV1bhy2zCEDC",
+    "src": "bilibili",
+    "heat": 8000764,
+    "author": "迷茫的小王吖",
+    "type": "AI影视",
+    "fans": 64029,
+    "pubAt": 1795668333000
+   },
+   {
+    "title": "“别人过得好 你就要扣自己的分吗”",
+    "url": "https://www.bilibili.com/video/BV1oSyJz1EiC",
+    "src": "bilibili",
+    "heat": 5861987,
+    "author": "毕检索",
+    "type": "AI影视",
+    "fans": 58017,
+    "pubAt": 1795402407000
+   },
+   {
+    "title": "白化棕熊前史【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1mJyfzzEBq",
+    "src": "bilibili",
+    "heat": 5215482,
+    "author": "制霸美食街",
+    "type": "AI影视",
+    "fans": 161301,
+    "pubAt": 1795522500000
+   },
+   {
+    "title": "“一辈子不结婚会咋样？”“前半辈子爽上天”【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1Zb17zLEZd",
+    "src": "bilibili",
+    "heat": 5084053,
+    "author": "宇宙探秘社",
+    "type": "AI影视",
+    "fans": 540238,
+    "pubAt": 1795752000000
+   },
+   {
+    "title": "「第一人称」真实的《西游记》有多恐怖？【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1j9ykzGEsK",
+    "src": "bilibili",
+    "heat": 4712633,
+    "author": "Sora_Vex",
+    "type": "AI影视",
+    "fans": 36331,
+    "pubAt": 1795607549000
+   }
+  ]
+ },
+ "low": {
+  "douyin": [
+   {
+    "title": "那些年的一些事",
+    "url": "https://www.douyin.com/video/7713043028772483321",
+    "src": "douyin",
+    "heat": 546667,
+    "author": "小昊导演",
+    "type": "AI影视",
+    "fans": 15371,
+    "pubAt": 1795846821000,
+    "low": true
+   },
+   {
+    "title": "童话镇",
+    "url": "https://www.douyin.com/video/7712870035321305832",
+    "src": "douyin",
+    "heat": 529759,
+    "author": "harbor",
+    "type": "AI整活",
+    "fans": 1564,
+    "pubAt": 1795792495000,
+    "low": true
+   },
+   {
+    "title": "别人AI出来不是女神就是男神，我AI出确是女汉子😂",
+    "url": "https://www.douyin.com/video/7711235160067016347",
+    "src": "douyin",
+    "heat": 480516,
+    "author": "月亮🌙✨",
+    "type": "AI整活",
+    "fans": 2416,
+    "pubAt": 1795411846000,
+    "low": true
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "\"授人以鱼，不如授人以渔\"【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1qH1pzxEc3",
+    "src": "bilibili",
+    "heat": 4404343,
+    "author": "陈大桃AIGC",
+    "type": "AI影视",
+    "fans": 7646,
+    "pubAt": 1795746470000,
+    "low": true
+   },
+   {
+    "title": "《中了一个亿》【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1TEymzrEWR",
+    "src": "bilibili",
+    "heat": 1895961,
+    "author": "骚了个饼",
+    "type": "AI影视",
+    "fans": 17728,
+    "pubAt": 1795661487000,
+    "low": true
+   }
+  ]
+ },
+ "review": {
+  "n": 107,
+  "days": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29"
+  ],
+  "byHorizon": [
+   {
+    "k": "24小时飙升",
+    "n": 62,
+    "avg": 0.22
+   },
+   {
+    "k": "近3天爆款",
+    "n": 34,
+    "avg": 0.094
+   },
+   {
+    "k": "本周热点",
+    "n": 8,
+    "avg": 0.064
+   },
+   {
+    "k": "长期热点",
+    "n": 3,
+    "avg": 0.022
+   }
+  ],
+  "byTiming": [
+   {
+    "k": "刚起势",
+    "n": 53,
+    "avg": 0.197
+   },
+   {
+    "k": "高峰期",
+    "n": 48,
+    "avg": 0.138
+   },
+   {
+    "k": "已饱和",
+    "n": 6,
+    "avg": 0.052
+   }
+  ],
+  "best": [
+   {
+    "date": "2026-11-28",
+    "src": "bilibili",
+    "title": "授人以渔，我用AI拍成了寓言短片",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 6.488214291786388,
+    "perDay": 3.191033064053636,
+    "from": 588170,
+    "to": 4404343,
+    "url": "https://www.bilibili.com/video/BV1qH1pzxEc3"
+   },
+   {
+    "date": "2026-11-24",
+    "src": "bilibili",
+    "title": "AI影视：别人过得好你就要扣分吗",
+    "horizon": "24小时飙升",
+    "timing": "高峰期",
+    "growth": 9.502586236242424,
+    "perDay": 1.575200100311375,
+    "from": 558147,
+    "to": 5861987,
+    "url": "https://www.bilibili.com/video/BV1oSyJz1EiC"
+   },
+   {
+    "date": "2026-11-29",
+    "src": "bilibili",
+    "title": "灭霸打三国杀口糊，AI演荒诞对局",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 0.7018512242430799,
+    "perDay": 0.679577322415014,
+    "from": 1737931,
+    "to": 2957700,
+    "url": "https://www.bilibili.com/video/BV1xm1szjEes"
+   },
+   {
+    "date": "2026-11-24",
+    "src": "bilibili",
+    "title": "AI还原《麦克白》对质名场面",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 3.415989738635925,
+    "perDay": 0.5662529384305461,
+    "from": 751557,
+    "to": 3318868,
+    "url": "https://www.bilibili.com/video/BV1szyHzwEg9"
+   },
+   {
+    "date": "2026-11-26",
+    "src": "bilibili",
+    "title": "AI短剧：末日吃丧尸成神，合集版",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 2.1483864148691065,
+    "perDay": 0.532710217536219,
+    "from": 1125878,
+    "to": 3544699,
+    "url": "https://www.bilibili.com/video/BV16nyXzyEuQ"
+   }
+  ]
+ },
+ "tools": [
+  {
+   "name": "即梦",
+   "n": 133,
+   "prev": 197,
+   "douyin": 110,
+   "bilibili": 23,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "天气一冷就乱穿衣服不是人之常情吗！ 全片由即梦AI制作",
+    "url": "https://www.douyin.com/video/7711340103780117626",
+    "src": "douyin",
+    "heat": 684979
+   }
+  },
+  {
+   "name": "DeepSeek",
+   "n": 69,
+   "prev": 91,
+   "douyin": 0,
+   "bilibili": 69,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "大肥鱼吃完白饭胜利结算❤️但是MC",
+    "url": "https://www.bilibili.com/video/BV1J91nzdEqA",
+    "src": "bilibili",
+    "heat": 2124740
+   }
+  },
+  {
+   "name": "Suno",
+   "n": 65,
+   "prev": 66,
+   "douyin": 1,
+   "bilibili": 64,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "N.V.D.A 改编自《Y.M.C.A》 歌词：Gemini 4 Neno 音频：Suno v6 MV： Claude Opus 5.5",
+    "url": "https://www.douyin.com/video/7712497932704025899",
+    "src": "douyin",
+    "heat": 25906
+   }
+  },
+  {
+   "name": "Seedance",
+   "n": 59,
+   "prev": 81,
+   "douyin": 14,
+   "bilibili": 45,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "用AI重新打开 经典课文《茅屋为秋风所破歌》，听 老师讲述杜甫笔下的诗圣胸怀。本片由Seedance 2.5制作。",
+    "url": "https://www.douyin.com/video/7711671534707805466",
+    "src": "douyin",
+    "heat": 143145
+   }
+  },
+  {
+   "name": "Sora",
+   "n": 30,
+   "prev": 38,
+   "douyin": 0,
+   "bilibili": 30,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "Sora",
+    "url": "https://www.bilibili.com/video/BV18ByrzaEft",
+    "src": "bilibili",
+    "heat": 6332
+   }
+  },
+  {
+   "name": "可灵",
+   "n": 29,
+   "prev": 50,
+   "douyin": 0,
+   "bilibili": 29,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "「第一人称」真实的《西游记》有多恐怖？【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1j9ykzGEsK",
+    "src": "bilibili",
+    "heat": 4712633
+   }
+  },
+  {
+   "name": "剪映",
+   "n": 22,
+   "prev": 14,
+   "douyin": 18,
+   "bilibili": 4,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "闺蜜我还是你唯一的小痛痛吗",
+    "url": "https://www.douyin.com/video/7712701063863118769",
+    "src": "douyin",
+    "heat": 244229
+   }
+  },
+  {
+   "name": "LibTV",
+   "n": 18,
+   "prev": 61,
+   "douyin": 18,
+   "bilibili": 0,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "出国旅游，让外国人发现我们的正确用法了本作品由LibTV制作",
+    "url": "https://www.douyin.com/video/7712014373753248955",
+    "src": "douyin",
+    "heat": 464827
+   }
+  },
+  {
+   "name": "豆包",
+   "n": 17,
+   "prev": 36,
+   "douyin": 2,
+   "bilibili": 15,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "#豆包",
+    "url": "https://www.douyin.com/video/7712110559487513529",
+    "src": "douyin",
+    "heat": 81687
+   }
+  },
+  {
+   "name": "Udio",
+   "n": 10,
+   "prev": 8,
+   "douyin": 0,
+   "bilibili": 10,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "【赤羽翻唱】妄语人间 | “可她只是远比传说鲜活”",
+    "url": "https://www.bilibili.com/video/BV1YEykzKEw4",
+    "src": "bilibili",
+    "heat": 25191
+   }
+  }
+ ],
+ "sent": 1796001074684
+}
