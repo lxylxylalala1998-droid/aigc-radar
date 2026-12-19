@@ -1,0 +1,481 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": 1797210651220,
+ "range": [
+  "2026-12-07",
+  "2026-12-13"
+ ],
+ "errors": [],
+ "summary": "AI影视长片持续霸榜，抖音虐恋短片与B站鬼畜双线爆发，24小时飙升信号后劲最足。",
+ "themes": [
+  {
+   "title": "AI情感虐恋短片",
+   "platform": "抖音",
+   "why": "高虐剧情+强情绪共鸣，分享率极高，持续产出爆款。"
+  },
+  {
+   "title": "AI鬼畜二创",
+   "platform": "B站",
+   "why": "经典IP+鬼畜调音，弹幕互动强，易形成系列化内容。"
+  },
+  {
+   "title": "AI国风志怪动画",
+   "platform": "双平台",
+   "why": "聊斋等传统IP改编，制作精良，跨平台通吃。"
+  },
+  {
+   "title": "AI怀旧童年回忆",
+   "platform": "双平台",
+   "why": "童年抽象行为、校园回忆等引发集体共鸣，转发高。"
+  },
+  {
+   "title": "AI整活抽象短剧",
+   "platform": "抖音",
+   "why": "低成本高创意，魔性循环易传播，适合快速起量。"
+  }
+ ],
+ "directions": [
+  {
+   "title": "AI情感虐恋短片续作",
+   "platform": "抖音",
+   "why": "24小时飙升信号强，虐恋题材分享率高，易出爆款。",
+   "how": "文生图定角色→图生视频做表情动作→剪辑加虐心BGM和字幕，前3秒设悬念。"
+  },
+  {
+   "title": "经典IP鬼畜二创",
+   "platform": "B站",
+   "why": "鬼畜类播放稳，经典角色+洗脑循环，弹幕互动高。",
+   "how": "找经典影视片段→AI变声调音→卡点剪辑循环，加魔性字幕和特效。"
+  },
+  {
+   "title": "国风志怪系列动画",
+   "platform": "双平台",
+   "why": "聊斋改编双平台爆款，系列化可养粉，长片有优势。",
+   "how": "选志怪故事→文生图出角色场景→图生视频做动态→剪辑配乐，分上下集。"
+  },
+  {
+   "title": "童年回忆杀AI短片",
+   "platform": "抖音",
+   "why": "怀旧题材持续在榜，易引发共鸣和转发。",
+   "how": "列童年场景清单→文生图还原→图生视频加动作→剪辑卡点配怀旧金曲。"
+  },
+  {
+   "title": "AI整活抽象短剧",
+   "platform": "抖音",
+   "why": "刚起势信号强，低成本高创意，适合快速试错。",
+   "how": "定荒诞设定→文生图出角色→图生视频做夸张动作→剪辑加音效和反转结尾。"
+  }
+ ],
+ "top": {
+  "douyin": [
+   {
+    "title": "AI短片《她死在分手那天》｜当你被困在人 如果注定要分别，我们为何还要相遇。｜ 虚构故事，请勿代入现实。切勿危害公共安全。",
+    "url": "https://www.douyin.com/video/7716484684976246070",
+    "src": "douyin",
+    "heat": 2035758,
+    "author": "至冬",
+    "type": "AI影视",
+    "fans": 60466,
+    "pubAt": 1796634107000
+   },
+   {
+    "title": "本作品使用",
+    "url": "https://www.douyin.com/video/7717224816033533238",
+    "src": "douyin",
+    "heat": 2019660,
+    "author": "一体人（废片利用专家）",
+    "type": "AI整活",
+    "fans": 286968,
+    "pubAt": 1796806430000
+   },
+   {
+    "title": "【自制ai动画】聊斋系列之《陆判》（上） 本片取材自《聊斋志异》陆判，这次写个男鬼，不写女鬼了，嘿嘿。 原著写的是：书生朱尔旦胆大背回十王殿的陆判神像，与阴间陆",
+    "url": "https://www.douyin.com/video/7716774470106500371",
+    "src": "douyin",
+    "heat": 1854378,
+    "author": "古卷残灯",
+    "type": "AI动画",
+    "fans": 1546908,
+    "pubAt": 1796701572000
+   },
+   {
+    "title": "童年荒诞录 小时候到底干过多少莫名其妙的事？（全片由即梦AI制作）",
+    "url": "https://www.douyin.com/video/7716817156737862962",
+    "src": "douyin",
+    "heat": 1159648,
+    "author": "炖捣像素",
+    "type": "AI动画",
+    "fans": 765037,
+    "pubAt": 1796724077000
+   },
+   {
+    "title": "“就算不是为我准备的 我也很喜欢”圣诞节番外篇！ 全片由即梦短剧制作",
+    "url": "https://www.douyin.com/video/7717884576239996223",
+    "src": "douyin",
+    "heat": 889551,
+    "author": "曼赤肯",
+    "type": "AI影视",
+    "fans": 857638,
+    "pubAt": 1796979681000
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+    "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+    "src": "bilibili",
+    "heat": 11525173,
+    "author": "岩罗Crv",
+    "type": "AI鬼畜",
+    "fans": 231848,
+    "pubAt": 1796791296000
+   },
+   {
+    "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
+    "url": "https://www.bilibili.com/video/BV1EVC7zzEFw",
+    "src": "bilibili",
+    "heat": 10834533,
+    "author": "疯狂AI阁",
+    "type": "AI影视",
+    "fans": 103349,
+    "pubAt": 1796893465000
+   },
+   {
+    "title": "行吧",
+    "url": "https://www.bilibili.com/video/BV1TACczGEoD",
+    "src": "bilibili",
+    "heat": 5242959,
+    "author": "俊俊和朗朗",
+    "type": "AI动画",
+    "fans": 297317,
+    "pubAt": 1796724625000
+   },
+   {
+    "title": "【自制ai动画】聊斋系列之《陆判》（上）",
+    "url": "https://www.bilibili.com/video/BV15ikQzZET6",
+    "src": "bilibili",
+    "heat": 5147863,
+    "author": "古卷残灯",
+    "type": "AI影视",
+    "fans": 350009,
+    "pubAt": 1796702400000
+   },
+   {
+    "title": "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】",
+    "url": "https://www.bilibili.com/video/BV16XCbzrEVr",
+    "src": "bilibili",
+    "heat": 4291681,
+    "author": "MJ宇宙校园",
+    "type": "AI影视",
+    "fans": 282495,
+    "pubAt": 1796739912000
+   }
+  ]
+ },
+ "low": {
+  "douyin": [
+   {
+    "title": "第二集《西游识妖》 本作品由 制作，AIGC志怪系列的一季西游二创片段，沉浸式取经人带来的压迫感，他们一行人刚到就发现了这一户人家就是妖，所以才选择在此借宿下。",
+    "url": "https://www.douyin.com/video/7717298979994394102",
+    "src": "douyin",
+    "heat": 525895,
+    "author": "编导陈胜",
+    "type": "AI影视",
+    "fans": 1951,
+    "pubAt": 1796823689000,
+    "low": true
+   },
+   {
+    "title": "愿你的仁慈胜过怒火",
+    "url": "https://www.douyin.com/video/7718259519645682994",
+    "src": "douyin",
+    "heat": 497069,
+    "author": "时一",
+    "type": "AI影视",
+    "fans": 17973,
+    "pubAt": 1797047336000,
+    "low": true
+   },
+   {
+    "title": "没有不刻薄的义务",
+    "url": "https://www.douyin.com/video/7716774661468320122",
+    "src": "douyin",
+    "heat": 418559,
+    "author": "AIGC凯.",
+    "type": "AI整活",
+    "fans": 4958,
+    "pubAt": 1796701612000,
+    "low": true
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "《宝宝酱油+宝宝水+宝宝碎碎面》母婴区到底有多少套路【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1rjCczYEvZ",
+    "src": "bilibili",
+    "heat": 1516995,
+    "author": "AIGC阿飞",
+    "type": "AI影视",
+    "fans": 27440,
+    "pubAt": 1796725155000,
+    "low": true
+   }
+  ]
+ },
+ "review": {
+  "n": 121,
+  "days": [
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "byHorizon": [
+   {
+    "k": "24小时飙升",
+    "n": 72,
+    "avg": 0.214
+   },
+   {
+    "k": "近3天爆款",
+    "n": 33,
+    "avg": 0.081
+   },
+   {
+    "k": "本周热点",
+    "n": 12,
+    "avg": 0.04
+   },
+   {
+    "k": "长期热点",
+    "n": 4,
+    "avg": 0.004
+   }
+  ],
+  "byTiming": [
+   {
+    "k": "刚起势",
+    "n": 57,
+    "avg": 0.218
+   },
+   {
+    "k": "高峰期",
+    "n": 51,
+    "avg": 0.097
+   },
+   {
+    "k": "已饱和",
+    "n": 13,
+    "avg": 0.09
+   }
+  ],
+  "best": [
+   {
+    "date": "2026-12-09",
+    "src": "bilibili",
+    "title": "聊斋陆判AI动画，国风志怪上集",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 20.077153935284702,
+    "perDay": 3.9894077968851964,
+    "from": 244239,
+    "to": 5147863,
+    "url": "https://www.bilibili.com/video/BV15ikQzZET6"
+   },
+   {
+    "date": "2026-12-13",
+    "src": "bilibili",
+    "title": "小姨带娃相亲8连败，AI拍成喜剧",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 2.845029940772303,
+    "perDay": 2.1089263919245753,
+    "from": 367058,
+    "to": 1411349,
+    "url": "https://www.bilibili.com/video/BV1UXCtzXEmh"
+   },
+   {
+    "date": "2026-12-13",
+    "src": "bilibili",
+    "title": "别把钱花太干净：AI短片拍扎心消费观",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 1.4363979609666415,
+    "perDay": 1.064754196705179,
+    "from": 263262,
+    "to": 641411,
+    "url": "https://www.bilibili.com/video/BV1t2kSzVE9N"
+   },
+   {
+    "date": "2026-12-09",
+    "src": "bilibili",
+    "title": "猫咪日常AI动画：行吧，就这样吧",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 5.224131012868607,
+    "perDay": 1.0380549485183914,
+    "from": 842360,
+    "to": 5242959,
+    "url": "https://www.bilibili.com/video/BV1TACczGEoD"
+   },
+   {
+    "date": "2026-12-10",
+    "src": "bilibili",
+    "title": "沈腾版斯内普，霍格沃茨第一堂课",
+    "horizon": "24小时飙升",
+    "timing": "高峰期",
+    "growth": 3.2654530139183064,
+    "perDay": 0.809772139393598,
+    "from": 2701981,
+    "to": 11525173,
+    "url": "https://www.bilibili.com/video/BV1uPCvzzEGC"
+   }
+  ]
+ },
+ "tools": [
+  {
+   "name": "即梦",
+   "n": 154,
+   "prev": 136,
+   "douyin": 133,
+   "bilibili": 21,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "AI短片《她死在分手那天》｜当你被困在人 如果注定要分别，我们为何还要相遇。｜ 虚构故事，请勿代入现实。切勿危害公共安全。",
+    "url": "https://www.douyin.com/video/7716484684976246070",
+    "src": "douyin",
+    "heat": 2035758
+   }
+  },
+  {
+   "name": "Suno",
+   "n": 60,
+   "prev": 81,
+   "douyin": 2,
+   "bilibili": 58,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "审判之外op纯享 op正式版来啦，也有一些剧情暗示哦 共创画面： 音乐作曲原创： 编曲演唱：suno",
+    "url": "https://www.douyin.com/video/7717266511034961203",
+    "src": "douyin",
+    "heat": 14330
+   }
+  },
+  {
+   "name": "DeepSeek",
+   "n": 50,
+   "prev": 100,
+   "douyin": 0,
+   "bilibili": 50,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "大肥鱼喝大了",
+    "url": "https://www.bilibili.com/video/BV1NvCLz2EnJ",
+    "src": "bilibili",
+    "heat": 1914668
+   }
+  },
+  {
+   "name": "Seedance",
+   "n": 49,
+   "prev": 62,
+   "douyin": 10,
+   "bilibili": 39,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "班长，请别长大| 沉浸式青春群像剧集-第六集 如果回到二十年前，你会怎么和青春对话？ 全片由即梦短剧制作 期待seedance2.6ing...",
+    "url": "https://www.douyin.com/video/7718003603411045670",
+    "src": "douyin",
+    "heat": 81717
+   }
+  },
+  {
+   "name": "可灵",
+   "n": 40,
+   "prev": 39,
+   "douyin": 2,
+   "bilibili": 38,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "谢甜心",
+    "url": "https://www.douyin.com/video/7717643933484268219",
+    "src": "douyin",
+    "heat": 33598
+   }
+  },
+  {
+   "name": "LibTV",
+   "n": 37,
+   "prev": 44,
+   "douyin": 36,
+   "bilibili": 1,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "本作品使用",
+    "url": "https://www.douyin.com/video/7717224816033533238",
+    "src": "douyin",
+    "heat": 2019660
+   }
+  },
+  {
+   "name": "剪映",
+   "n": 18,
+   "prev": 11,
+   "douyin": 18,
+   "bilibili": 0,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "“老师：请联系孩子妈妈”",
+    "url": "https://www.douyin.com/video/7716558573229255528",
+    "src": "douyin",
+    "heat": 284772
+   }
+  },
+  {
+   "name": "豆包",
+   "n": 16,
+   "prev": 32,
+   "douyin": 4,
+   "bilibili": 12,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "豆包VS灵光",
+    "url": "https://www.douyin.com/video/7717874632573463936",
+    "src": "douyin",
+    "heat": 127745
+   }
+  },
+  {
+   "name": "OiiOii",
+   "n": 16,
+   "prev": 28,
+   "douyin": 13,
+   "bilibili": 3,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "女孩的脚，应该用来向前奔跑本【童话故事改编—灰姑娘】 【本视频由OiiOii Ai制作】",
+    "url": "https://www.douyin.com/video/7716394410572860687",
+    "src": "douyin",
+    "heat": 560006
+   }
+  },
+  {
+   "name": "Sora",
+   "n": 12,
+   "prev": 29,
+   "douyin": 0,
+   "bilibili": 12,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "SORA西口空良2025年团队比赛视频（连帽卫衣蓝鞋子）",
+    "url": "https://www.bilibili.com/video/BV1k9CYz4ENj",
+    "src": "bilibili",
+    "heat": 5987
+   }
+  }
+ ],
+ "sent": 1797210679155
+}
