@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": 1797815437030,
+ "range": [
+  "2026-12-14",
+  "2026-12-20"
+ ],
+ "errors": [],
+ "summary": "AI整活与IP二创霸榜，可灵工具热度翻倍，24小时起势选题后劲最强。",
+ "themes": [
+  {
+   "title": "IP二创整活",
+   "platform": "双平台",
+   "why": "漫威、甄嬛、咒术等IP自带认知，短平快恶搞分享率极高，评论区自带梗。"
+  },
+  {
+   "title": "AI志怪动画",
+   "platform": "双平台",
+   "why": "聊斋、画皮、民俗怪谈连更，国风审美+悬疑钩子，45秒到6分钟都能爆。"
+  },
+  {
+   "title": "AI情感催泪短片",
+   "platform": "双平台",
+   "why": "亲情、遗憾、治愈题材收藏转发高，10秒到1分钟就能泪崩，完播好。"
+  },
+  {
+   "title": "AI音乐魔性循环",
+   "platform": "B站",
+   "why": "翻唱、DJ、空耳小曲洗脑，BGM自带传播，适合做陪伴式循环内容。"
+  },
+  {
+   "title": "AI特效模板玩法",
+   "platform": "抖音",
+   "why": "9秒换装、变身、童年怀旧模板人人可套，低门槛高分享，跟热点快。"
+  }
+ ],
+ "directions": [
+  {
+   "title": "跨年AI情感催泪短片",
+   "platform": "双平台",
+   "why": "跨年热搜在榜，亲情遗憾类10秒泪崩作品持续爆，时效窗口正开。",
+   "how": "选一个具体遗憾场景→写一句反转台词→文生图定角色→图生视频做表情特写→卡点配BGM收尾。"
+  },
+  {
+   "title": "漫威/甄嬛IP短平快整活",
+   "platform": "抖音",
+   "why": "甄嬛版复联、灭霸系列多次上榜，分享量远超点赞，二创空间还很大。",
+   "how": "抓一个IP名场面→换角色套梗→10到25秒内出反转→结尾留一句可接梗台词。"
+  },
+  {
+   "title": "聊斋志怪AI动画连更",
+   "platform": "双平台",
+   "why": "陆判、画皮、黄鼠狼财神连续出爆款，志怪题材有追更粘性。",
+   "how": "选一个志怪故事→拆成3到5集→每集结尾留悬念→统一国风美术风格做系列封面。"
+  },
+  {
+   "title": "AI音乐洗脑循环小曲",
+   "platform": "B站",
+   "why": "五条悟小曲、东北民谣翻唱播放破500万，BGM类内容长尾播放稳。",
+   "how": "选一首高认知旋律→改词或换曲风做反差→生成人声与伴奏→配简单画面做循环版。"
+  },
+  {
+   "title": "AI特效模板跟拍挑战",
+   "platform": "抖音",
+   "why": "魅影变身9秒37万赞，模板类内容起势快，24小时飙升信号最强。",
+   "how": "定一个9到15秒反差动作→生成前后两版形象→卡点切换→留模板口播引导跟拍。"
+  }
+ ],
+ "top": {
+  "douyin": [
+   {
+    "title": "在金山里挖金矿，什么体验？",
+    "url": "https://www.douyin.com/video/7719123249573039400",
+    "src": "douyin",
+    "heat": 867134,
+    "author": "直男财经",
+    "type": "AI整活",
+    "fans": 23603846,
+    "pubAt": 1797248444000
+   },
+   {
+    "title": "一个小小的比武大会先导片",
+    "url": "https://www.douyin.com/video/7719232460361452810",
+    "src": "douyin",
+    "heat": 689917,
+    "author": "林树（三角洲行动）",
+    "type": "AI整活",
+    "fans": 14518142,
+    "pubAt": 1797307200000
+   },
+   {
+    "title": "《醒春》 千年一梦醒，一跃万山春。 羊年还没到，小羊🐑先来给大家拜个早年啦！祝大家绵绵吉祥，喜气洋洋。 全片由即梦AI创作",
+    "url": "https://www.douyin.com/video/7720196867354610985",
+    "src": "douyin",
+    "heat": 658235,
+    "author": "Gavin.T",
+    "type": "AI动画",
+    "fans": 39797,
+    "pubAt": 1797499319000,
+    "low": true
+   },
+   {
+    "title": "《反相之地》EP10",
+    "url": "https://www.douyin.com/video/7719180340627033395",
+    "src": "douyin",
+    "heat": 523923,
+    "author": "潘鱼晏",
+    "type": "AI影视",
+    "fans": 2865680,
+    "pubAt": 1797312164000
+   },
+   {
+    "title": "#要做一只有文化的猫",
+    "url": "https://www.douyin.com/video/7719158795519712073",
+    "src": "douyin",
+    "heat": 446873,
+    "author": "祝鲜鲜",
+    "type": "AI整活",
+    "fans": 2700,
+    "pubAt": 1797256711000,
+    "low": true
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "《你看我像啥》",
+    "url": "https://www.bilibili.com/video/BV1SzUaz1EgB",
+    "src": "bilibili",
+    "heat": 6065247,
+    "author": "Flicker2045",
+    "type": "AI影视",
+    "fans": 76471,
+    "pubAt": 1797576635000
+   },
+   {
+    "title": "如果我能看到别人的剩余生命【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1yPUTzYE3y",
+    "src": "bilibili",
+    "heat": 5574945,
+    "author": "迷茫的小王吖",
+    "type": "AI影视",
+    "fans": 67538,
+    "pubAt": 1797330420000
+   },
+   {
+    "title": "《五条悟の小曲》《新宿决战の小曲》认真的雪DJ",
+    "url": "https://www.bilibili.com/video/BV1q4U3zPEfL",
+    "src": "bilibili",
+    "heat": 5451590,
+    "author": "XFinds寻宝",
+    "type": "AI音乐",
+    "fans": 736247,
+    "pubAt": 1797389937000
+   },
+   {
+    "title": "《吃苦》",
+    "url": "https://www.bilibili.com/video/BV1JiCRzJEQ2",
+    "src": "bilibili",
+    "heat": 4167592,
+    "author": "何艺为_",
+    "type": "AI影视",
+    "fans": 3945,
+    "pubAt": 1797250688000,
+    "low": true
+   },
+   {
+    "title": "毁灭博士喝大了！非得跟他们打",
+    "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
+    "src": "bilibili",
+    "heat": 4142536,
+    "author": "特效小哥studio",
+    "type": "AI影视",
+    "fans": 4729446,
+    "pubAt": 1797414242000
+   }
+  ]
+ },
+ "low": {
+  "douyin": [
+   {
+    "title": "《醒春》 千年一梦醒，一跃万山春。 羊年还没到，小羊🐑先来给大家拜个早年啦！祝大家绵绵吉祥，喜气洋洋。 全片由即梦AI创作",
+    "url": "https://www.douyin.com/video/7720196867354610985",
+    "src": "douyin",
+    "heat": 658235,
+    "author": "Gavin.T",
+    "type": "AI动画",
+    "fans": 39797,
+    "pubAt": 1797499319000,
+    "low": true
+   },
+   {
+    "title": "#要做一只有文化的猫",
+    "url": "https://www.douyin.com/video/7719158795519712073",
+    "src": "douyin",
+    "heat": 446873,
+    "author": "祝鲜鲜",
+    "type": "AI整活",
+    "fans": 2700,
+    "pubAt": 1797256711000,
+    "low": true
+   },
+   {
+    "title": "《羊跑年来》看完央视羊年春晚吉祥物做了一个新春短片 北京日报活动-新春短片《羊跑年来》本视频由Seko制作，再次体验可灵4.5Preview全流程 ，羊年启新岁",
+    "url": "https://www.douyin.com/video/7720639101476687145",
+    "src": "douyin",
+    "heat": 272807,
+    "author": "二滴鹅（AI春晚）",
+    "type": "AI动画",
+    "fans": 18637,
+    "pubAt": 1797638400000,
+    "low": true
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "《吃苦》",
+    "url": "https://www.bilibili.com/video/BV1JiCRzJEQ2",
+    "src": "bilibili",
+    "heat": 4167592,
+    "author": "何艺为_",
+    "type": "AI影视",
+    "fans": 3945,
+    "pubAt": 1797250688000,
+    "low": true
+   },
+   {
+    "title": "【抢先版】为了帮邻居捡东西，他把窗户改成了门，最后收到的是整改通知【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1i3UczeE8P",
+    "src": "bilibili",
+    "heat": 3579446,
+    "author": "Bingo剧院",
+    "type": "AI影视",
+    "fans": 8574,
+    "pubAt": 1797263322000,
+    "low": true
+   },
+   {
+    "title": "当人贩子遇到宗族村的开服老玩家！【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1bZUKzBENz",
+    "src": "bilibili",
+    "heat": 3124134,
+    "author": "是小豆耶aigc",
+    "type": "AI影视",
+    "fans": 25294,
+    "pubAt": 1797335531000,
+    "low": true
+   }
+  ]
+ },
+ "review": {
+  "n": 116,
+  "days": [
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "byHorizon": [
+   {
+    "k": "24小时飙升",
+    "n": 67,
+    "avg": 0.257
+   },
+   {
+    "k": "近3天爆款",
+    "n": 39,
+    "avg": 0.09
+   },
+   {
+    "k": "本周热点",
+    "n": 10,
+    "avg": 0.043
+   }
+  ],
+  "byTiming": [
+   {
+    "k": "刚起势",
+    "n": 49,
+    "avg": 0.302
+   },
+   {
+    "k": "高峰期",
+    "n": 64,
+    "avg": 0.099
+   },
+   {
+    "k": "已饱和",
+    "n": 3,
+    "avg": 0.014
+   }
+  ],
+  "best": [
+   {
+    "date": "2026-12-20",
+    "src": "bilibili",
+    "title": "AI影视：满10岁被锁门外，规则怪谈",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 1.7095845394307476,
+    "perDay": 1.6552787333289165,
+    "from": 911687,
+    "to": 2470293,
+    "url": "https://www.bilibili.com/video/BV1V1U4zTEuS"
+   },
+   {
+    "date": "2026-12-19",
+    "src": "bilibili",
+    "title": "黄鼠狼被封财神？民俗怪谈AI短剧",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 3.2016247468044012,
+    "perDay": 1.5750604988434478,
+    "from": 1443548,
+    "to": 6065247,
+    "url": "https://www.bilibili.com/video/BV1SzUaz1EgB"
+   },
+   {
+    "date": "2026-12-15",
+    "src": "bilibili",
+    "title": "AI整活：猫猫自首无效，荒诞萌宠剧",
+    "horizon": "24小时飙升",
+    "timing": "高峰期",
+    "growth": 9.951341363583207,
+    "perDay": 1.5713362989579966,
+    "from": 213775,
+    "to": 2341123,
+    "url": "https://www.bilibili.com/video/BV1hdCRzvEzQ"
+   },
+   {
+    "date": "2026-12-17",
+    "src": "bilibili",
+    "title": "毁灭博士喝大了！漫威同人AI整活",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 6.2189613499209715,
+    "perDay": 1.5421850103774846,
+    "from": 573841,
+    "to": 4142536,
+    "url": "https://www.bilibili.com/video/BV16EmUz3EH1"
+   },
+   {
+    "date": "2026-12-14",
+    "src": "bilibili",
+    "title": "AI短片：我能看到一切事情发生的概率",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 9.194188020919244,
+    "perDay": 1.3073570260672647,
+    "from": 515315,
+    "to": 5253218,
+    "url": "https://www.bilibili.com/video/BV1vKyKzBEp8"
+   }
+  ]
+ },
+ "tools": [
+  {
+   "name": "可灵",
+   "n": 128,
+   "prev": 48,
+   "douyin": 2,
+   "bilibili": 126,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "《羊跑年来》看完央视羊年春晚吉祥物做了一个新春短片 北京日报活动-新春短片《羊跑年来》本视频由Seko制作，再次体验可灵4.5Preview全流程 ，羊年启新岁",
+    "url": "https://www.douyin.com/video/7720639101476687145",
+    "src": "douyin",
+    "heat": 272807
+   }
+  },
+  {
+   "name": "Suno",
+   "n": 71,
+   "prev": 68,
+   "douyin": 0,
+   "bilibili": 71,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "米津玄师《库奇马齐以给给，嘛咪呗呗烘》",
+    "url": "https://www.bilibili.com/video/BV1KUmUzDEfr",
+    "src": "bilibili",
+    "heat": 1636852
+   }
+  },
+  {
+   "name": "GPT",
+   "n": 55,
+   "prev": 29,
+   "douyin": 0,
+   "bilibili": 55,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "《骗人斩》用gpt6.3astra将高中时期的幻想招 式做成动画，素材特效建模动作全部为自制，无外部资产",
+    "url": "https://www.bilibili.com/video/BV1WNC9zDEQL",
+    "src": "bilibili",
+    "heat": 1112311
+   }
+  },
+  {
+   "name": "DeepSeek",
+   "n": 49,
+   "prev": 86,
+   "douyin": 0,
+   "bilibili": 49,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "你不是外国AI吗？",
+    "url": "https://www.bilibili.com/video/BV11EUKzNEyX",
+    "src": "bilibili",
+    "heat": 1753160
+   }
+  },
+  {
+   "name": "Seedance",
+   "n": 34,
+   "prev": 63,
+   "douyin": 1,
+   "bilibili": 33,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "许宏宇导演&热血动物使用Seedance2.6，创作首支AI短片《此刻》 神话不必被锁在过去，也不必等到未来， 想象萌生之时，就让它在此刻发生。 Seedanc",
+    "url": "https://www.douyin.com/video/7719752314940050722",
+    "src": "douyin",
+    "heat": 42485
+   }
+  },
+  {
+   "name": "剪映",
+   "n": 33,
+   "prev": 32,
+   "douyin": 31,
+   "bilibili": 2,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "谁会更胜一筹",
+    "url": "https://www.douyin.com/video/7719720839533817563",
+    "src": "douyin",
+    "heat": 132442
+   }
+  },
+  {
+   "name": "即梦",
+   "n": 25,
+   "prev": 198,
+   "douyin": 6,
+   "bilibili": 19,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "《醒春》 千年一梦醒，一跃万山春。 羊年还没到，小羊🐑先来给大家拜个早年啦！祝大家绵绵吉祥，喜气洋洋。 全片由即梦AI创作",
+    "url": "https://www.douyin.com/video/7720196867354610985",
+    "src": "douyin",
+    "heat": 658235
+   }
+  },
+  {
+   "name": "Sora",
+   "n": 20,
+   "prev": 13,
+   "douyin": 0,
+   "bilibili": 20,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "当KBS偌大的舞台只剩下主舞一人",
+    "url": "https://www.bilibili.com/video/BV1BtUVz3ErC",
+    "src": "bilibili",
+    "heat": 8556
+   }
+  },
+  {
+   "name": "豆包",
+   "n": 15,
+   "prev": 24,
+   "douyin": 0,
+   "bilibili": 15,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "交给我吧……",
+    "url": "https://www.bilibili.com/video/BV1XQCRzMERN",
+    "src": "bilibili",
+    "heat": 408939
+   }
+  },
+  {
+   "name": "LibTV",
+   "n": 12,
+   "prev": 44,
+   "douyin": 1,
+   "bilibili": 11,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "《马上到羊年》“羊”来了，记得看到最喔 感谢各位股东对小龙的喜欢， 好多朋友在评论区催我做羊。 但我突然想到，马年还没结束，总得让小马和大家好好告个别吧？ 于是",
+    "url": "https://www.douyin.com/video/7720806601163389775",
+    "src": "douyin",
+    "heat": 16960
+   }
+  }
+ ],
+ "sent": 1797815465993
+}

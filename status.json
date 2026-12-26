@@ -1,0 +1,115 @@
+{
+ "runAt": 1798281263630,
+ "sources": {
+  "weibo": {
+   "name": "微博热搜",
+   "ok": true,
+   "count": 50,
+   "ms": 1043,
+   "lastOk": 1798281263630
+  },
+  "douyinHot": {
+   "name": "抖音热榜+话题视频",
+   "ok": true,
+   "count": 125,
+   "ms": 65656,
+   "warnings": [],
+   "lastOk": 1798281263630
+  },
+  "biliHot": {
+   "name": "B站热搜",
+   "ok": true,
+   "count": 50,
+   "ms": 860,
+   "lastOk": 1798281263630
+  },
+  "biliAI": {
+   "name": "B站 AI 稿件",
+   "ok": true,
+   "count": 998,
+   "ms": 94098,
+   "warnings": [],
+   "lastOk": 1798281263630
+  },
+  "tikhub": {
+   "name": "抖音高赞 AIGC（每天一次）",
+   "ok": true,
+   "count": 313,
+   "ms": 114965,
+   "warnings": [
+    "详情 7722067675337215270：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 7721758571586719027：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 7722759045156818227：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 7721699429266230578：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 7722122065561991537：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request."
+   ],
+   "info": "热榜 602 条，查详情 150 条（新视频 100、刷新老视频累计赞 50），带 AI 标 313 条；本次约花 0.166 美元，余额约 1.305",
+   "lastOk": 1798244451515
+  },
+  "xhs": {
+   "name": "小红书 AIGC + 热点（每天一次）",
+   "ok": true,
+   "count": 16,
+   "ms": 4697,
+   "warnings": [
+    "内容广场 AI/近7天/第2页：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 6b2880d5000000000b038b1f：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 6b2b5672000000003302e0c8：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 6b25fec5000000000602609b：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.",
+    "详情 6b290017000000000c00d6aa：TikHub 400 Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request."
+   ],
+   "info": "内容广场 34 条，查详情 8 条，带 AI 标 16 条；热点 0 条；本次约花 0.02 美元，余额约 1.45",
+   "lastOk": 1798244451515
+  },
+  "qqmusic": {
+   "name": "QQ音乐榜",
+   "ok": true,
+   "count": 100,
+   "ms": 1762,
+   "lastOk": 1798281263630
+  },
+  "netease": {
+   "name": "网易云音乐榜",
+   "ok": true,
+   "count": 100,
+   "ms": 2658,
+   "lastOk": 1798281263630
+  },
+  "douyinMusic": {
+   "name": "抖音热歌榜",
+   "ok": true,
+   "count": 100,
+   "ms": 2985,
+   "lastOk": 1798281263630
+  },
+  "biliMusic": {
+   "name": "B站音乐榜",
+   "ok": true,
+   "count": 31,
+   "ms": 2104,
+   "lastOk": 1798281263630
+  },
+  "rss": {
+   "name": "AI 资讯 RSS",
+   "ok": true,
+   "count": 38,
+   "ms": 4468,
+   "warnings": [],
+   "lastOk": 1798281263630
+  },
+  "hn": {
+   "name": "Hacker News",
+   "ok": true,
+   "count": 8,
+   "ms": 2261,
+   "lastOk": 1798281263630
+  },
+  "hf": {
+   "name": "Hugging Face 热门模型",
+   "ok": true,
+   "count": 25,
+   "ms": 1971,
+   "lastOk": 1798281263630
+  }
+ }
+}
