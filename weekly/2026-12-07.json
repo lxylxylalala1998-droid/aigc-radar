@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": 1796605841777,
+ "range": [
+  "2026-11-30",
+  "2026-12-06"
+ ],
+ "errors": [],
+ "summary": "AI短剧靠亲情彩礼题材冲千万播放，B站鬼畜动画长片稳定吸量，工具热度整体回落",
+ "themes": [
+  {
+   "title": "AI家庭情感短剧",
+   "platform": "双平台",
+   "why": "彩礼、隔代带娃、双标这类共鸣点强，时长2-4分钟能撑完播，转发率高"
+  },
+  {
+   "title": "AI鬼畜二创",
+   "platform": "B站",
+   "why": "多动症、对对子系列连载化，弹幕互动强，老粉追更带来稳定播放"
+  },
+  {
+   "title": "萌宠拟人整活",
+   "platform": "抖音",
+   "why": "柴犬摆摊、猫咪恋爱这类低门槛高分享，几十秒就能出片，量产容易"
+  },
+  {
+   "title": "神话怪兽长片",
+   "platform": "B站",
+   "why": "盘古、西游第一人称恐怖向，13分钟长片也能起量，IP认知度自带流量"
+  },
+  {
+   "title": "AI换人变装模板",
+   "platform": "抖音",
+   "why": "12秒短平快，粉丝向和跟拍属性强，模板化复制成本低"
+  }
+ ],
+ "directions": [
+  {
+   "title": "24小时内跟刚起势的梗",
+   "platform": "双平台",
+   "why": "复盘显示刚起势标签平均涨幅+26%，远高于已饱和的+7%",
+   "how": "盯热搜榜前24小时新梗，当天出8-20秒短版试水，数据好再扩成系列"
+  },
+  {
+   "title": "家庭情感AI短剧连载",
+   "platform": "抖音",
+   "why": "彩礼、长辈双标类连续出爆款，2-4分钟时长完播和分享都稳",
+   "how": "选一个家庭矛盾点写3集脚本，先文生图定角色，再图生视频做对话，剪辑卡情绪点"
+  },
+  {
+   "title": "萌宠摆摊治愈系列",
+   "platform": "抖音",
+   "why": "柴犬炒酸奶665万播放、分享46.8万，分享率是同类最高",
+   "how": "固定一个动物角色+一种小吃，30-60秒一个循环，结尾留反转钩子做成日更系列"
+  },
+  {
+   "title": "B站鬼畜连载化",
+   "platform": "B站",
+   "why": "多动症、对对子都做到4.0、第11期，连载能沉淀老粉和弹幕",
+   "how": "选一个固定人物或梗做编号系列，每期换场景不换人设，标题带期数方便追更"
+  },
+  {
+   "title": "第一人称IP恐怖体验",
+   "platform": "B站",
+   "why": "狮驼岭、考古类第一人称播放500万+，长片也能起量",
+   "how": "选认知度高的IP写第一视角脚本，文生图出场景，图生视频做运镜，配音加环境音拉氛围"
+  }
+ ],
+ "top": {
+  "douyin": [
+   {
+    "title": "猫X猫抓板 一则童话，小甜饼，西幻，BG。（全片由即梦短剧制作）",
+    "url": "https://www.douyin.com/video/7714590841255333183",
+    "src": "douyin",
+    "heat": 649235,
+    "author": "雁吱吱",
+    "type": "AI影视",
+    "fans": 175640,
+    "pubAt": 1796205039000
+   },
+   {
+    "title": "权政宇的权是权威的权，元俊叙的俊是英俊的俊。",
+    "url": "https://www.douyin.com/video/7714750911389650176",
+    "src": "douyin",
+    "heat": 520769,
+    "author": "云枝枝（努力版）",
+    "type": "AI影视",
+    "fans": 50421,
+    "pubAt": 1796292000000
+   },
+   {
+    "title": "长辈的双标好像有亿点点过分。。全片由即梦AI制作",
+    "url": "https://www.douyin.com/video/7714341962735684900",
+    "src": "douyin",
+    "heat": 441790,
+    "author": "比格小小酥",
+    "type": "AI影视",
+    "fans": 87701,
+    "pubAt": 1796135230000
+   },
+   {
+    "title": "孙子，这算不扫兴吗？ 本作品由LibTV制作",
+    "url": "https://www.douyin.com/video/7714251596770725162",
+    "src": "douyin",
+    "heat": 421545,
+    "author": "别闹了豆刨",
+    "type": "AI影视",
+    "fans": 3982636,
+    "pubAt": 1796121816000
+   },
+   {
+    "title": "谁家后生长得这么俊 剧情演绎，无不良影响",
+    "url": "https://www.douyin.com/video/7714715751631307366",
+    "src": "douyin",
+    "heat": 417273,
+    "author": "CORTIS_BIGHIT、",
+    "type": "AI换人",
+    "fans": 130532,
+    "pubAt": 1796222234000
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "觉醒了前世记忆",
+    "url": "https://www.bilibili.com/video/BV1hJ1vzjEs9",
+    "src": "bilibili",
+    "heat": 7032691,
+    "author": "自动鬼畜中的WZ",
+    "type": "AI鬼畜",
+    "fans": 1913484,
+    "pubAt": 1796270400000
+   },
+   {
+    "title": "根本没有这样的考古...",
+    "url": "https://www.bilibili.com/video/BV1iRknz5EHr",
+    "src": "bilibili",
+    "heat": 5737769,
+    "author": "人类观察所",
+    "type": "AI影视",
+    "fans": 233968,
+    "pubAt": 1796357123000
+   },
+   {
+    "title": "多 动 症 王 子",
+    "url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+    "src": "bilibili",
+    "heat": 5030976,
+    "author": "這麽熊",
+    "type": "AI鬼畜",
+    "fans": 131649,
+    "pubAt": 1796206641000
+   },
+   {
+    "title": "孙悟空之食佛【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1ew19z6Evg",
+    "src": "bilibili",
+    "heat": 5006472,
+    "author": "哼我超凶的哦",
+    "type": "AI影视",
+    "fans": 16432,
+    "pubAt": 1796038099000,
+    "low": true
+   },
+   {
+    "title": "多 动 症 4.0（宋老虎番外篇）",
+    "url": "https://www.bilibili.com/video/BV1dhyrzME9J",
+    "src": "bilibili",
+    "heat": 4610127,
+    "author": "岩罗Crv",
+    "type": "AI鬼畜",
+    "fans": 212635,
+    "pubAt": 1796097600000
+   }
+  ]
+ },
+ "low": {
+  "douyin": [
+   {
+    "title": "我不介意这个刀切过洋葱，但是我介意这个西瓜上有洋葱味，就像我不介意我爱的人有过去，但是我介意他的过去还没过去”",
+    "url": "https://www.douyin.com/video/7714763030119006705",
+    "src": "douyin",
+    "heat": 400418,
+    "author": "用户6511033830",
+    "type": "AI整活",
+    "fans": 1039,
+    "pubAt": 1796233244000,
+    "low": true
+   },
+   {
+    "title": "我没生活费就这样暗示",
+    "url": "https://www.douyin.com/video/7714149310141276010",
+    "src": "douyin",
+    "heat": 303664,
+    "author": "Σ>―(〃°ω°〃)达♡→",
+    "type": "AI整活",
+    "fans": 2218,
+    "pubAt": 1796090349000,
+    "low": true
+   },
+   {
+    "title": "别感冒了 兄弟们",
+    "url": "https://www.douyin.com/video/7714010717619924070",
+    "src": "douyin",
+    "heat": 294992,
+    "author": "你当像鸟飞往你的山",
+    "type": "AI整活",
+    "fans": 1899,
+    "pubAt": 1796058081000,
+    "low": true
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "孙悟空之食佛【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1ew19z6Evg",
+    "src": "bilibili",
+    "heat": 5006472,
+    "author": "哼我超凶的哦",
+    "type": "AI影视",
+    "fans": 16432,
+    "pubAt": 1796038099000,
+    "low": true
+   },
+   {
+    "title": "当你班主任是你爸同学 （合集一口气看完）【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1dN1vzRETG",
+    "src": "bilibili",
+    "heat": 3124883,
+    "author": "重楼AI",
+    "type": "AI影视",
+    "fans": 21080,
+    "pubAt": 1796120662000,
+    "low": true
+   },
+   {
+    "title": "致最后一代童年没有网的小孩，也致第一代走进AI的大人。你第一次上网，是哪一年？【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV15W1Cz1EX9",
+    "src": "bilibili",
+    "heat": 1108290,
+    "author": "我是日行一扇",
+    "type": "AI影视",
+    "fans": 9685,
+    "pubAt": 1796201143000,
+    "low": true
+   }
+  ]
+ },
+ "review": {
+  "n": 114,
+  "days": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "byHorizon": [
+   {
+    "k": "24小时飙升",
+    "n": 69,
+    "avg": 0.261
+   },
+   {
+    "k": "近3天爆款",
+    "n": 32,
+    "avg": 0.054
+   },
+   {
+    "k": "本周热点",
+    "n": 11,
+    "avg": 0.02
+   },
+   {
+    "k": "长期热点",
+    "n": 2,
+    "avg": 0.005
+   }
+  ],
+  "byTiming": [
+   {
+    "k": "刚起势",
+    "n": 62,
+    "avg": 0.264
+   },
+   {
+    "k": "已饱和",
+    "n": 7,
+    "avg": 0.072
+   },
+   {
+    "k": "高峰期",
+    "n": 45,
+    "avg": 0.069
+   }
+  ],
+  "best": [
+   {
+    "date": "2026-12-06",
+    "src": "bilibili",
+    "title": "AI娘的大学生活：5~8集合集",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 5.834676204528424,
+    "perDay": 5.649379056166758,
+    "from": 258898,
+    "to": 1769484,
+    "url": "https://www.bilibili.com/video/BV1yokhzXEdz"
+   },
+   {
+    "date": "2026-12-06",
+    "src": "bilibili",
+    "title": "AI整活：GTA上海，册那！",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 4.41279052103904,
+    "perDay": 4.272649496721134,
+    "from": 592470,
+    "to": 3206916,
+    "url": "https://www.bilibili.com/video/BV1VwkYzuEnY"
+   },
+   {
+    "date": "2026-12-06",
+    "src": "bilibili",
+    "title": "AI影视：灭霸打三国杀口糊第二集",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 1.2937877230962618,
+    "perDay": 1.2526997231333836,
+    "from": 1002370,
+    "to": 2299224,
+    "url": "https://www.bilibili.com/video/BV1Sjkxz1EGt"
+   },
+   {
+    "date": "2026-12-05",
+    "src": "bilibili",
+    "title": "海阔天空尾奏AI小曲：00后当老师循环歌单",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 1.8879647535762656,
+    "perDay": 0.9287968757436217,
+    "from": 434881,
+    "to": 1255921,
+    "url": "https://www.bilibili.com/video/BV1oo1TzjE4J"
+   },
+   {
+    "date": "2026-12-04",
+    "src": "bilibili",
+    "title": "AI影视：为国制药，致敬玻尿酸之父",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 1.826555278117197,
+    "perDay": 0.5795944423738469,
+    "from": 602336,
+    "to": 1702536,
+    "url": "https://www.bilibili.com/video/BV1T916ztE6S"
+   }
+  ]
+ },
+ "tools": [
+  {
+   "name": "即梦",
+   "n": 106,
+   "prev": 212,
+   "douyin": 92,
+   "bilibili": 14,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "猫X猫抓板 一则童话，小甜饼，西幻，BG。（全片由即梦短剧制作）",
+    "url": "https://www.douyin.com/video/7714590841255333183",
+    "src": "douyin",
+    "heat": 649235
+   }
+  },
+  {
+   "name": "DeepSeek",
+   "n": 75,
+   "prev": 89,
+   "douyin": 1,
+   "bilibili": 74,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "在爱中长大的大肥鱼呀~（40） 形象来自",
+    "url": "https://www.douyin.com/video/7714355052911054114",
+    "src": "douyin",
+    "heat": 20718
+   }
+  },
+  {
+   "name": "Suno",
+   "n": 68,
+   "prev": 79,
+   "douyin": 0,
+   "bilibili": 68,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "小时候没有开智时的想法belike",
+    "url": "https://www.bilibili.com/video/BV1PLk6zCEsr",
+    "src": "bilibili",
+    "heat": 646595
+   }
+  },
+  {
+   "name": "Seedance",
+   "n": 49,
+   "prev": 88,
+   "douyin": 8,
+   "bilibili": 41,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "以你之名 「本作品使用 人类的明天与未来，都是你所创造的... 全程Seedance2.5 1080p制作 改编自漫画《odd and kind》 （内容纯属虚",
+    "url": "https://www.douyin.com/video/7715103791707721011",
+    "src": "douyin",
+    "heat": 119103
+   }
+  },
+  {
+   "name": "可灵",
+   "n": 32,
+   "prev": 32,
+   "douyin": 2,
+   "bilibili": 30,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "修成了，回村看看。",
+    "url": "https://www.douyin.com/video/7714289763242495266",
+    "src": "douyin",
+    "heat": 15525
+   }
+  },
+  {
+   "name": "Sora",
+   "n": 21,
+   "prev": 31,
+   "douyin": 0,
+   "bilibili": 21,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "【A2O SOUL】跳初雪的两个近视眼孩子，sono一直在痛击哥哥呀！",
+    "url": "https://www.bilibili.com/video/BV1GKkYziEFH",
+    "src": "bilibili",
+    "heat": 9147
+   }
+  },
+  {
+   "name": "豆包",
+   "n": 20,
+   "prev": 22,
+   "douyin": 3,
+   "bilibili": 17,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "幸好豆包在我上大学之前发明出来了。远古时期没有豆包都是怎么上课的啊",
+    "url": "https://www.douyin.com/video/7714171860532026085",
+    "src": "douyin",
+    "heat": 108674
+   }
+  },
+  {
+   "name": "LibTV",
+   "n": 19,
+   "prev": 45,
+   "douyin": 18,
+   "bilibili": 1,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "孙子，这算不扫兴吗？ 本作品由LibTV制作",
+    "url": "https://www.douyin.com/video/7714251596770725162",
+    "src": "douyin",
+    "heat": 421545
+   }
+  },
+  {
+   "name": "Udio",
+   "n": 16,
+   "prev": 11,
+   "douyin": 0,
+   "bilibili": 16,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "怎么和洁爱联姻之京婚越界好像【AI全民制作人】",
+    "url": "https://www.bilibili.com/video/BV1yV1izuEhK",
+    "src": "bilibili",
+    "heat": 375764
+   }
+  },
+  {
+   "name": "OiiOii",
+   "n": 12,
+   "prev": 14,
+   "douyin": 10,
+   "bilibili": 2,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "吓鼠了吓鼠了！T^T 【本视频由OiiOii AI 生成】",
+    "url": "https://www.douyin.com/video/7714226820257795328",
+    "src": "douyin",
+    "heat": 310832
+   }
+  }
+ ],
+ "sent": 1796605868800
+}

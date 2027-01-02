@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": 1798420276214,
+ "range": [
+  "2026-12-21",
+  "2026-12-27"
+ ],
+ "errors": [],
+ "summary": "AI动画长片化、童年IP情怀杀成主流，24小时飙升选题后劲最足，即梦反超可灵。",
+ "themes": [
+  {
+   "title": "童年IP情怀贺岁",
+   "platform": "抖音",
+   "why": "喜羊羊、童年动画片改编贺岁短片，情怀+过年节点，分享率极高"
+  },
+  {
+   "title": "AI动画原创长片",
+   "platform": "抖音",
+   "why": "6分钟以上原创故事持续爆，靠设定和反转留人，收藏分享双高"
+  },
+  {
+   "title": "漫威/咒术同人整活",
+   "platform": "B站",
+   "why": "复联、咒术、鬼畜二创稳定出爆款，粉丝基数大、弹幕互动强"
+  },
+  {
+   "title": "AI科普拟人脑洞",
+   "platform": "B站",
+   "why": "破骨细胞、素菜吃出肉感这类知识拟人，低成本高传播"
+  },
+  {
+   "title": "AI鬼畜洗脑循环",
+   "platform": "B站",
+   "why": "但丁冷崩、沈腾斯内普，短时长强洗脑，完播和收藏都高"
+  }
+ ],
+ "directions": [
+  {
+   "title": "童年动画IP贺岁短片",
+   "platform": "抖音",
+   "why": "《等你开饭》6140粉破966万，情怀+过年是本周最强流量口",
+   "how": "选一个童年IP角色→写回家过年小故事→文生图定角色→图生视频做动作→剪辑卡点配怀旧BGM"
+  },
+  {
+   "title": "原创AI动画长片连载",
+   "platform": "抖音",
+   "why": "《移动的家》《地府实习生》持续涨，长片靠设定留人、分享高",
+   "how": "先定一个强设定和反转点→分集写脚本→统一角色图→图生视频逐镜生成→加旁白和字幕做成系列"
+  },
+  {
+   "title": "24小时飙升型热点整活",
+   "platform": "双平台",
+   "why": "复盘显示24小时飙升选题后劲+16%，刚起势标签涨幅最高",
+   "how": "盯当天热搜和梗→2小时内出短平快整活→文生图出角色→图生视频做动作→当天发布抢时效"
+  },
+  {
+   "title": "知识拟人脑洞科普",
+   "platform": "B站",
+   "why": "破骨细胞、素菜吃出肉感均破400万，知识+拟人低成本高传播",
+   "how": "挑一个冷知识→把主体拟人成角色→写30秒反差脚本→文生图出角色→图生视频做表情动作→配解说"
+  },
+  {
+   "title": "AI鬼畜洗脑循环短片",
+   "platform": "B站",
+   "why": "但丁冷崩、沈腾斯内普播放400万+，短时长强洗脑收藏高",
+   "how": "选一个魔性台词或梗→循环结构写脚本→文生图出角色→图生视频做夸张动作→卡点循环剪辑配洗脑BGM"
+  }
+ ],
+ "top": {
+  "douyin": [
+   {
+    "title": "我每天爬900级台阶，就为了输给我老婆--《三点十六分》 在这座城里，我每爬一级台阶， 就能换老婆清醒一秒。 九百级，刚好十五分钟。 我们每天都会玩一个游戏， ",
+    "url": "https://www.douyin.com/video/7723398028266179882",
+    "src": "douyin",
+    "heat": 3142500,
+    "author": "Lagore造梦空间",
+    "type": "AI动画",
+    "fans": 173646,
+    "pubAt": 1798243745000
+   },
+   {
+    "title": "体育课争夺战！各科老师超燃对决! 「本作品由 制作」",
+    "url": "https://www.douyin.com/video/7723254171566214438",
+    "src": "douyin",
+    "heat": 1906675,
+    "author": "十万个挑战",
+    "type": "AI动画",
+    "fans": 2494927,
+    "pubAt": 1798210247000
+   },
+   {
+    "title": "《爷爷，您今天忙吗？》 “你掉的是金的、银的，还是这颗普通的？”一只诚实的小鸟，一位热心的河神。原本是个奖励诚实的故事，直到精卫问了一句：“爷爷，您今天忙吗？”",
+    "url": "https://www.douyin.com/video/7723575139745679807",
+    "src": "douyin",
+    "heat": 1583606,
+    "author": "幻辰叙 HuanChen",
+    "type": "AI动画",
+    "fans": 161870,
+    "pubAt": 1798284975000
+   },
+   {
+    "title": "《移动的家》第四话：全家福 人这一生，总有一天会放下肩上的担子。愿那时的你，依然有自己喜欢的事，也有人等你回家。",
+    "url": "https://www.douyin.com/video/7722837713224764713",
+    "src": "douyin",
+    "heat": 1418332,
+    "author": "编导李让",
+    "type": "AI动画",
+    "fans": 1108764,
+    "pubAt": 1798113282000
+   },
+   {
+    "title": "今年除夕 你的童年悄悄来敲门 最后有小彩蛋 本篇由即梦一站式多模型平台创作，全片由即梦AI制作。 这是一部献给童年、也献给屏幕前每一位已经长大的你的 2027 ",
+    "url": "https://www.douyin.com/video/7723162355214978339",
+    "src": "douyin",
+    "heat": 1273607,
+    "author": "顾得满good",
+    "type": "AI动画",
+    "fans": 71568,
+    "pubAt": 1798188867000
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "根本没有这样的复联😭【复联5平行宇宙】",
+    "url": "https://www.bilibili.com/video/BV1pgUrztETz",
+    "src": "bilibili",
+    "heat": 7593758,
+    "author": "茶咩cc",
+    "type": "AI影视",
+    "fans": 748000,
+    "pubAt": 1797921862000
+   },
+   {
+    "title": "沈腾·斯内普与魁地奇比赛",
+    "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
+    "src": "bilibili",
+    "heat": 6297807,
+    "author": "岩罗Crv",
+    "type": "AI鬼畜",
+    "fans": 381990,
+    "pubAt": 1798110822000
+   },
+   {
+    "title": "尚气：我刚加入复联没多久，我已经发现三个问题了",
+    "url": "https://www.bilibili.com/video/BV1LaSKzJE7Y",
+    "src": "bilibili",
+    "heat": 5964894,
+    "author": "啊Pro派",
+    "type": "AI鬼畜",
+    "fans": 140853,
+    "pubAt": 1797906194000
+   },
+   {
+    "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+    "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
+    "src": "bilibili",
+    "heat": 5698221,
+    "author": "特效小哥studio",
+    "type": "AI动画",
+    "fans": 4748760,
+    "pubAt": 1798086300000
+   },
+   {
+    "title": "《关于使用臀部减缓后坐力的研究》",
+    "url": "https://www.bilibili.com/video/BV1g1Ufz4EYQ",
+    "src": "bilibili",
+    "heat": 5319575,
+    "author": "北美燕双鹰",
+    "type": "AI整活",
+    "fans": 1504335,
+    "pubAt": 1797908700000
+   }
+  ]
+ },
+ "low": {
+  "douyin": [
+   {
+    "title": "用小时候的动画片做了一个贺岁短片《等你开饭》 小时候不是总盼着长大吗，现在累不累啊，记得再苦再难，也要回家过年哦！因为家里都等着你开饭呢，新年快乐，小朋友！！！",
+    "url": "https://www.douyin.com/video/7722434848257887538",
+    "src": "douyin",
+    "heat": 942550,
+    "author": "冰镜",
+    "type": "AI动画",
+    "fans": 6140,
+    "pubAt": 1798019485000,
+    "low": true
+   },
+   {
+    "title": "本视频由即梦网页版制作 终于有一个生肖 能让这么多大人想起自己的童年",
+    "url": "https://www.douyin.com/video/7722004210942807027",
+    "src": "douyin",
+    "heat": 775010,
+    "author": "叶秋",
+    "type": "AI特效玩法",
+    "fans": 35289,
+    "pubAt": 1797919214000,
+    "low": true
+   },
+   {
+    "title": "我可是今年的销冠啊🏆 「本作品由 制作」 上一秒威风凛凛大C位，下一秒胡茬肚腩二郎腿，这不就是周五下午5点59分的我本人吗？！ 劳驾，挪一挪～把舞台留给新人，",
+    "url": "https://www.douyin.com/video/7722436892935335386",
+    "src": "douyin",
+    "heat": 738068,
+    "author": "超人不喝汽水·",
+    "type": "AI动画",
+    "fans": 6977,
+    "pubAt": 1798019955000,
+    "low": true
+   }
+  ],
+  "bilibili": [
+   {
+    "title": "2027春晚小品《心病》- 烂梗篇",
+    "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
+    "src": "bilibili",
+    "heat": 3477321,
+    "author": "正橘级",
+    "type": "AI整活",
+    "fans": 22207,
+    "pubAt": 1798082577000,
+    "low": true
+   },
+   {
+    "title": "流化床干盐有多吓人？老汪吴总小王并排焊成打地鼠！",
+    "url": "https://www.bilibili.com/video/BV15yU6zLEhQ",
+    "src": "bilibili",
+    "heat": 3249778,
+    "author": "蒸汽炼金师",
+    "type": "AI整活",
+    "fans": 13479,
+    "pubAt": 1797925896000,
+    "low": true
+   },
+   {
+    "title": "《哑口榫》这发生了什么事情呢？（1）",
+    "url": "https://www.bilibili.com/video/BV1WFUUz7EBh",
+    "src": "bilibili",
+    "heat": 3075294,
+    "author": "真的假的真的真的",
+    "type": "AI影视",
+    "fans": 29593,
+    "pubAt": 1797984170000,
+    "low": true
+   }
+  ]
+ },
+ "review": {
+  "n": 131,
+  "days": [
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "byHorizon": [
+   {
+    "k": "24小时飙升",
+    "n": 83,
+    "avg": 0.16
+   },
+   {
+    "k": "近3天爆款",
+    "n": 33,
+    "avg": 0.11
+   },
+   {
+    "k": "本周热点",
+    "n": 14,
+    "avg": 0.044
+   },
+   {
+    "k": "长期热点",
+    "n": 1,
+    "avg": 0
+   }
+  ],
+  "byTiming": [
+   {
+    "k": "已饱和",
+    "n": 5,
+    "avg": 0.152
+   },
+   {
+    "k": "刚起势",
+    "n": 73,
+    "avg": 0.15
+   },
+   {
+    "k": "高峰期",
+    "n": 53,
+    "avg": 0.11
+   }
+  ],
+  "best": [
+   {
+    "date": "2026-12-22",
+    "src": "bilibili",
+    "title": "AI动画《万家一巷》第一回：一根面，三百里",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 6.519652638204828,
+    "perDay": 1.080628992434613,
+    "from": 724432,
+    "to": 5447477,
+    "url": "https://www.bilibili.com/video/BV1XDUJzSEvg"
+   },
+   {
+    "date": "2026-12-23",
+    "src": "bilibili",
+    "title": "但丁冷崩冷崩一冷崩，洗脑循环38秒",
+    "horizon": "24小时飙升",
+    "timing": "刚起势",
+    "growth": 5.3412635358461245,
+    "perDay": 1.0612264594346157,
+    "from": 683463,
+    "to": 4334019,
+    "url": "https://www.bilibili.com/video/BV1x7Ufz1EwS"
+   },
+   {
+    "date": "2026-12-25",
+    "src": "bilibili",
+    "title": "咒术回战真结局！宿傩：我从地狱回来了",
+    "horizon": "24小时飙升",
+    "timing": "高峰期",
+    "growth": 3.071821487064715,
+    "perDay": 1.0128285744338166,
+    "from": 1399428,
+    "to": 5698221,
+    "url": "https://www.bilibili.com/video/BV1cSUDzQEVo"
+   },
+   {
+    "date": "2026-12-25",
+    "src": "bilibili",
+    "title": "AI影视：人生无限存档，校园爽文脑洞",
+    "horizon": "近3天爆款",
+    "timing": "高峰期",
+    "growth": 2.681491326269845,
+    "perDay": 0.884130490257657,
+    "from": 1130886,
+    "to": 4163347,
+    "url": "https://www.bilibili.com/video/BV1AGSKzAECs"
+   },
+   {
+    "date": "2026-12-25",
+    "src": "bilibili",
+    "title": "AI整活：臀部减缓后坐力研究，一本正经胡说八道",
+    "horizon": "近3天爆款",
+    "timing": "高峰期",
+    "growth": 2.2576053095860247,
+    "perDay": 0.744368504801092,
+    "from": 1632971,
+    "to": 5319575,
+    "url": "https://www.bilibili.com/video/BV1g1Ufz4EYQ"
+   }
+  ]
+ },
+ "tools": [
+  {
+   "name": "即梦",
+   "n": 173,
+   "prev": 130,
+   "douyin": 152,
+   "bilibili": 21,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "我每天爬900级台阶，就为了输给我老婆--《三点十六分》 在这座城里，我每爬一级台阶， 就能换老婆清醒一秒。 九百级，刚好十五分钟。 我们每天都会玩一个游戏， ",
+    "url": "https://www.douyin.com/video/7723398028266179882",
+    "src": "douyin",
+    "heat": 3142500
+   }
+  },
+  {
+   "name": "可灵",
+   "n": 138,
+   "prev": 220,
+   "douyin": 24,
+   "bilibili": 114,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "《爷爷，您今天忙吗？》 “你掉的是金的、银的，还是这颗普通的？”一只诚实的小鸟，一位热心的河神。原本是个奖励诚实的故事，直到精卫问了一句：“爷爷，您今天忙吗？”",
+    "url": "https://www.douyin.com/video/7723575139745679807",
+    "src": "douyin",
+    "heat": 1583606
+   }
+  },
+  {
+   "name": "Suno",
+   "n": 71,
+   "prev": 87,
+   "douyin": 0,
+   "bilibili": 71,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "佩丽卡：再见了，所有的葱！《八千里路明月照》上岸♩小曲",
+    "url": "https://www.bilibili.com/video/BV1ddSazZEzC",
+    "src": "bilibili",
+    "heat": 209000
+   }
+  },
+  {
+   "name": "GPT",
+   "n": 45,
+   "prev": 74,
+   "douyin": 1,
+   "bilibili": 44,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "相爱相杀。 ，gpt6.3+可灵4.5这效果惊艳我了。",
+    "url": "https://www.douyin.com/video/7721635689976106255",
+    "src": "douyin",
+    "heat": 135023
+   }
+  },
+  {
+   "name": "Seedance",
+   "n": 43,
+   "prev": 47,
+   "douyin": 5,
+   "bilibili": 38,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "我不是天生内向，只是举过一次手 全片由即梦AI制作",
+    "url": "https://www.douyin.com/video/7722450327749253547",
+    "src": "douyin",
+    "heat": 212158
+   }
+  },
+  {
+   "name": "LibTV",
+   "n": 41,
+   "prev": 66,
+   "douyin": 34,
+   "bilibili": 7,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "体育课争夺战！各科老师超燃对决! 「本作品由 制作」",
+    "url": "https://www.douyin.com/video/7723254171566214438",
+    "src": "douyin",
+    "heat": 1906675
+   }
+  },
+  {
+   "name": "豆包",
+   "n": 40,
+   "prev": 39,
+   "douyin": 17,
+   "bilibili": 23,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "豆包vs灵光",
+    "url": "https://www.douyin.com/video/7721746719855173738",
+    "src": "douyin",
+    "heat": 434145
+   }
+  },
+  {
+   "name": "DeepSeek",
+   "n": 28,
+   "prev": 55,
+   "douyin": 1,
+   "bilibili": 27,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "再次见到暗恋三年的人是在KTV……",
+    "url": "https://www.douyin.com/video/7722479461622384549",
+    "src": "douyin",
+    "heat": 245162
+   }
+  },
+  {
+   "name": "Sora",
+   "n": 21,
+   "prev": 23,
+   "douyin": 0,
+   "bilibili": 21,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "我担年末舞台存在感迎来史诗级退展",
+    "url": "https://www.bilibili.com/video/BV1QwSgzxEhw",
+    "src": "bilibili",
+    "heat": 6362
+   }
+  },
+  {
+   "name": "剪映",
+   "n": 10,
+   "prev": 42,
+   "douyin": 8,
+   "bilibili": 2,
+   "xiaohongshu": 0,
+   "best": {
+    "title": "噜妹生气了",
+    "url": "https://www.douyin.com/video/7722766595155994491",
+    "src": "douyin",
+    "heat": 61370
+   }
+  }
+ ],
+ "sent": 1798420304947
+}

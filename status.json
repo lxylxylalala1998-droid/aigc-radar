@@ -1,0 +1,101 @@
+{
+ "runAt": 1798886798851,
+ "sources": {
+  "weibo": {
+   "name": "微博热搜",
+   "ok": true,
+   "count": 50,
+   "ms": 1286,
+   "lastOk": 1798886798851
+  },
+  "douyinHot": {
+   "name": "抖音热榜+话题视频",
+   "ok": true,
+   "count": 121,
+   "ms": 67184,
+   "warnings": [],
+   "lastOk": 1798886798851
+  },
+  "biliHot": {
+   "name": "B站热搜",
+   "ok": true,
+   "count": 50,
+   "ms": 1130,
+   "lastOk": 1798886798851
+  },
+  "biliAI": {
+   "name": "B站 AI 稿件",
+   "ok": true,
+   "count": 851,
+   "ms": 116982,
+   "warnings": [],
+   "lastOk": 1798886798851
+  },
+  "tikhub": {
+   "name": "抖音高赞 AIGC（每天一次）",
+   "ok": false,
+   "count": 0,
+   "ms": 2212,
+   "error": "TikHub 余额只剩 0.048 美元，已暂停抖音高赞榜，充值后自动恢复",
+   "lastOk": 1798676447897
+  },
+  "xhs": {
+   "name": "小红书 AIGC + 热点（每天一次）",
+   "ok": false,
+   "count": 0,
+   "ms": 762,
+   "error": "TikHub 余额只剩 0.048 美元，已暂停小红书，充值后自动恢复",
+   "lastOk": 1798676447897
+  },
+  "qqmusic": {
+   "name": "QQ音乐榜",
+   "ok": true,
+   "count": 100,
+   "ms": 2388,
+   "lastOk": 1798886798851
+  },
+  "netease": {
+   "name": "网易云音乐榜",
+   "ok": true,
+   "count": 100,
+   "ms": 3600,
+   "lastOk": 1798886798851
+  },
+  "douyinMusic": {
+   "name": "抖音热歌榜",
+   "ok": true,
+   "count": 100,
+   "ms": 2599,
+   "lastOk": 1798886798851
+  },
+  "biliMusic": {
+   "name": "B站音乐榜",
+   "ok": true,
+   "count": 30,
+   "ms": 2178,
+   "lastOk": 1798886798851
+  },
+  "rss": {
+   "name": "AI 资讯 RSS",
+   "ok": true,
+   "count": 35,
+   "ms": 4023,
+   "warnings": [],
+   "lastOk": 1798886798851
+  },
+  "hn": {
+   "name": "Hacker News",
+   "ok": true,
+   "count": 26,
+   "ms": 2364,
+   "lastOk": 1798886798851
+  },
+  "hf": {
+   "name": "Hugging Face 热门模型",
+   "ok": true,
+   "count": 25,
+   "ms": 2104,
+   "lastOk": 1798886798851
+  }
+ }
+}
